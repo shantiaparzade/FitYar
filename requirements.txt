@@ -1,0 +1,18 @@
+# IMPORTANT: Flet is pinned to 0.28.3 deliberately.
+# Flet 0.80.0+ introduced breaking API changes (e.g. ImageFit -> BoxFit,
+# button `text=` -> `label=`, and other renames) as part of their move
+# toward a declarative 1.0 API. This project uses the classic imperative
+# API (page.views, ft.app(target=main), ft.Icons, page.window.width, etc.)
+# which matches 0.28.x. Flet's own migration guide recommends pinning to
+# exactly this version if you are not migrating to the new API style.
+# If you want to upgrade later, see: https://flet.dev/blog/flet-1-0-beta/
+flet==0.28.3
+
+# Groq's official Python SDK. The chat.completions.create() interface
+# used in this project is stable across recent versions; if a future
+# version changes the API, check https://github.com/groq/groq-python
+groq>=0.31,<1.0
+
+bcrypt>=4.2,<5.0
+Pillow>=11.0,<12.0
+reportlab>=4.2,<5.0
